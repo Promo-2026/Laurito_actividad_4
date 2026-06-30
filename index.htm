@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página educativa sobre el mundo de la programación y el desarrollo web.">
+    <title>Mundo Programación</title>
+    
+    <!-- Importación de Google Fonts: Montserrat (Títulos) y Fira Code (Código/Texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Personalizado */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+        }
+
+        body {
+            font-family: 'Fira Code', monospace; /* Fuente 1 */
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif; /* Fuente 2 */
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .content-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            background-color: var(--primary-color);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .content-box { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Desarrollo Web y Programación</h1>
+        <p class="subtitle">Construyendo el futuro, una línea de código a la vez.</p>
+    </header>
+
+    <main>
+        <div class="image-container">
+            <!-- Imagen con texto alternativo (Atributo ALT) optimizado para Lighthouse/Accesibilidad -->
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pantalla de computadora mostrando código HTML y CSS colorido en un editor de texto">
+        </div>
+
+        <div class="content-box">
+            <h2>¿Por qué aprender a programar?</h2>
+            <p>La programación no es solo escribir código; es aprender a pensar de manera lógica para resolver problemas complejos. Las herramientas de Google, como las que estamos investigando, hacen que este proceso sea mucho más profesional.</p>
+            
+            <h3>Lenguajes más demandados:</h3>
+            <ul>
+                <li><strong>JavaScript:</strong> El rey de la web dinámica y el frontend.</li>
+                <li><strong>Python:</strong> Excelente para Inteligencia Artificial y ciencia de datos.</li>
+                <li><strong>Java / C#:</strong> Clásicos corporativos y desarrollo de videojuegos.</li>
+                <li><strong>SQL:</strong> Fundamental para el manejo de Bases de Datos.</li>
+            </ul>
+
+            <div class="btn-container">
+                <button class="btn" onclick="alert('¡Iniciaste tu primera función en JavaScript!')">Comenzar a Programar</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Trabajo Práctico: Herramientas de Google - 7mo C</p>
+    </footer>
+
+</body>
+</html>
